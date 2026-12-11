@@ -78,3 +78,10 @@ Soubor je rozdělený do sekcí (v pořadí v `<script>`):
 ## Poznámka
 
 Zdrojové texty o bezpečnosti jsou zjednodušené a slouží pouze ke vzdělávání. V reálném světě používejte jen oficiální a ověřené zdroje softwaru.
+
+## Chybějící kroky
+
+- Dodělat simulaci darkwebu
+- Přidat questy na deepweb
+- Přidat simulaci ukradení osobních údajů
+  
